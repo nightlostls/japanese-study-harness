@@ -1,0 +1,99 @@
+# Kho từ vựng tiếng Nhật
+
+| Chủ đề | Tiếng Nhật | Cách đọc / Ghi chú | Nghĩa tiếng Việt |
+| --- | --- | --- | --- |
+| Thông tin cá nhân | 私 (わたし) | watashi | tôi |
+| Thông tin cá nhân | はじめまして | hajimemashite | xin chào (lần đầu gặp) |
+| Thông tin cá nhân | (どうぞ) よろしくおねがいします | yoroshiku onegaishimasu | hân hạnh làm quen |
+| Thông tin cá nhân | なまえ / おなまえ | namae / onamae | tên |
+| Thông tin cá nhân | しゅっしん | shusshin | nơi xuất thân |
+| Thông tin cá nhân | くに | kuni | đất nước |
+| Thông tin cá nhân | どちら | dochira | ở đâu (lịch sự) |
+| Thông tin cá nhân | どちらからですか？ | dochira kara desu ka | bạn đến từ đâu? |
+| Thông tin cá nhân | みなさん | minasan | mọi người |
+| Thông tin cá nhân | ともだち | tomodachi | bạn bè |
+| Thông tin cá nhân | おなじ | onaji | giống nhau |
+| Thông tin cá nhân | かいしゃ | kaisha | công ty |
+| Thông tin cá nhân | えーと | eeto | ờ... |
+| Thông tin cá nhân | そうですか | sou desu ka | vậy à |
+| Thông tin cá nhân | こくせき | kokuseki | quốc tịch |
+| Thông tin cá nhân | せいねんがっぴ | seinengappi | ngày tháng năm sinh |
+| Thông tin cá nhân | せいれき | seireki | năm dương lịch |
+| Thông tin cá nhân | ねん / がつ / にち | nen / gatsu / nichi | năm / tháng / ngày |
+| Thông tin cá nhân | じゅうしょ | juusho | địa chỉ |
+| Thông tin cá nhân | でんわばんごう | denwa bangou | số điện thoại |
+| Thông tin cá nhân | メール | meeru | email |
+| Thông tin cá nhân | もうしこみしょ | moushikomisho | đơn đăng ký |
+| Thông tin cá nhân | くる / きます | kuru / kimasu | đến |
+| Đồ ăn & Izakaya | 居酒屋 (いざかや) | izakaya | quán rượu kiểu Nhật |
+| Đồ ăn & Izakaya | 刺身 (さしみ) | sashimi | sashimi (gỏi cá sống) |
+| Đồ ăn & Izakaya | 唐揚げ (からあげ) | karaage | gà rán (chiên giòn) |
+| Đồ ăn & Izakaya | 焼き鳥 (やきとり) | yakitori | thịt gà nướng |
+| Đồ ăn & Izakaya | 枝豆 (えだまめ) | edamame | đậu nành Nhật |
+| Đồ ăn & Izakaya | 生ビール (なまビール) | nama-biiru | bia tươi |
+| Đồ ăn & Izakaya | マヨネーズ | mayoneezu | nước sốt mayonnaise |
+| Đồ ăn & Izakaya | シリアル | shiriaru | ngũ cốc |
+| Đồ ăn & Izakaya | あさごはん | asagohan | bữa sáng |
+| Đồ ăn & Izakaya | にく / やさい / さかな | niku / yasai / sakana | thịt / rau / cá |
+| Đồ ăn & Izakaya | デザート | dezaato | tráng miệng |
+| Đồ ăn & Izakaya | アイスクリーム | aisukuriimu | kem |
+| Đồ ăn & Izakaya | アップルパイ | appurupai | bánh táo |
+| Đồ ăn & Izakaya | ドリンク | dorinku | đồ uống |
+| Đồ ăn & Izakaya | ホットコーヒー | hotto-koohii | cà phê nóng |
+| Đồ ăn & Izakaya | アイスコーヒー | aisu-koohii | cà phê đá |
+| Đồ ăn & Izakaya | ウーロン茶 (ウーロンちゃ) | uuroncha | trà oolong |
+| Tiệm Hamburger | ハンバーガー | hanbaagaa | bánh hamburger |
+| Tiệm Hamburger | ダブル | daburu | nhân đôi |
+| Tiệm Hamburger | チーズ | chiizu | phô mai |
+| Tiệm Hamburger | てりやき | teriyaki | sốt teriyaki |
+| Tiệm Hamburger | チキン | chikin | gà |
+| Tiệm Hamburger | フィッシュ | fisshu | cá |
+| Tiệm Hamburger | 単品 (たんぴん) | tanpin | riêng lẻ (gọi lẻ) |
+| Tiệm Hamburger | セット | setto | set (combo) |
+| Tiệm Hamburger | フライドポテト | furaido-poteto | khoai tây chiên |
+| Số đếm & Quán ăn | 1つ 〜 9つ | ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ | 1 cái đến 9 cái |
+| Số đếm & Quán ăn | いくつ | ikutsu | bao nhiêu (cái) |
+| Số đếm & Quán ăn | サイズ (S / M / L) | saizu (エス / エム / エル) | kích cỡ (nhỏ / vừa / lớn) |
+| Số đếm & Quán ăn | テイクアウトで | teikuauto de | tôi mang về |
+| Số đếm & Quán ăn | ここで | koko de | tôi ăn ở đây |
+| Số đếm & Quán ăn | ここ、いいですか？ | koko, ii desu ka | tôi ngồi ở đây được không? |
+| Số đếm & Quán ăn | どうですか？ | doo desu ka | thế nào? |
+| Số đếm & Quán ăn | おいしいです | oishii desu | ngon |
+| Số đếm & Quán ăn | あと | ato | thêm nữa |
+| Số đếm & Quán ăn | うーん | uun | ừm (đang suy nghĩ) |
+| Số đếm & Quán ăn | すみません | sumimasen | xin lỗi (gọi nhân viên / bắt chuyện) |
+| Số đếm & Quán ăn | ある / あります | aru / arimasu | có |
+| Công sở & Hành động | 更衣室 (こういしつ) | kooishitsu | phòng thay đồ |
+| Công sở & Hành động | 食堂 (しょくどう) | shokudoo | nhà ăn |
+| Công sở & Hành động | 給湯室 (きゅうとうしつ) | kyuutooshitsu | phòng pha trà / cà phê |
+| Công sở & Hành động | 会議室 (かいぎしつ) | kaigishitsu | phòng họp |
+| Công sở & Hành động | 喫煙所 (きつえんじょ) | kitsuenjo | khu vực hút thuốc |
+| Công sở & Hành động | 倉庫 (そうこ) | sooko | nhà kho |
+| Công sở & Hành động | 応接室 (おうせつしつ) | oosetsushitsu | phòng tiếp khách |
+| Công sở & Hành động | 事務室 (じむしつ) | jimushitsu | văn phòng |
+| Công sở & Hành động | 着替える / 着替えます | kigaeru / kigaemasu | thay quần áo |
+| Công sở & Hành động | ご飯を食べる / 食べます | gohan o taberu / tabemasu | ăn cơm |
+| Công sở & Hành động | お茶をいれる / いれます | ocha o ireru / iremasu | pha trà |
+| Công sở & Hành động | 打ち合わせをする / します | uchiawase o suru / shimasu | họp / trao đổi |
+| Công sở & Hành động | ほんをよみます | hon o yomimasu | đọc sách |
+| Công sở & Hành động | 男性 (だんせい) | dansee | nam giới |
+| Công sở & Hành động | いる / います | iru / imasu | có / ở (người) |
+| Công sở & Hành động | たぶん | tabun | có lẽ |
+| Công sở & Hành động | 探してみます (さがしてみます) | sagashite mimasu | tôi sẽ thử tìm |
+| Vị trí & Đồ dùng | 上 (うえ) / 下 (した) | ue / shita | trên / dưới |
+| Vị trí & Đồ dùng | 中 (なか) / 横 (よこ) | naka / yoko | trong / bên cạnh |
+| Vị trí & Đồ dùng | ここ / そこ / あそこ | koko / soko / asoko | đằng này / đằng đó / đằng kia |
+| Vị trí & Đồ dùng | 箱 (はこ) | hako | cái hộp |
+| Vị trí & Đồ dùng | FAX (ファックス) | fakkusu | máy fax |
+| Vị trí & Đồ dùng | コピー機 (コピーき) | kopiiki | máy photocopy |
+| Vị trí & Đồ dùng | はさみ | hasami | cái kéo |
+| Vị trí & Đồ dùng | 机 (つくえ) | tsukue | bàn |
+| Vị trí & Đồ dùng | ごみ箱 (ごみばこ) | gomibako | thùng rác |
+| Vị trí & Đồ dùng | のり | nori | hồ dán |
+| Vị trí & Đồ dùng | 引き出し (ひきだし) | hikidashi | ngăn kéo |
+| Vị trí & Đồ dùng | ガムテープ | gamu-teepu | băng dính |
+| Vị trí & Đồ dùng | ありました | arimashita | có ở đây (khi tìm thấy) |
+| Phát âm bổ sung | おばあさん / おじいさん | obaasan / ojiisan | bà / ông |
+| Phát âm bổ sung | すうじ / とけい | suuji / tokei | chữ số / đồng hồ |
+| Phát âm bổ sung | おねえさん / ひこうき | oneesan / hikouki | chị gái / máy bay |
+| Phát âm bổ sung | こおり / きっぷ / あさって | koori / kippu / asatte | đá / vé / ngày kia |
