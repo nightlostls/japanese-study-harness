@@ -97,3 +97,7 @@
 | Phát âm bổ sung | すうじ / とけい | suuji / tokei | chữ số / đồng hồ |
 | Phát âm bổ sung | おねえさん / ひこうき | oneesan / hikouki | chị gái / máy bay |
 | Phát âm bổ sung | こおり / きっぷ / あさって | koori / kippu / asatte | đá / vé / ngày kia |
+| Kanji trọng tâm | 魚 | さかな (Hán Việt: NGƯ) | cá |
+| Kanji trọng tâm | 上 | うえ (Hán Việt: THƯỢNG) | trên (thượng) |
+| Kanji trọng tâm | 下 | した (Hán Việt: HẠ) | dưới (hạ) |
+| Kanji trọng tâm | 中 | なか (Hán Việt: TRUNG) | trong (trung) |
