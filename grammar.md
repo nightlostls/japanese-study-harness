@@ -24,3 +24,7 @@
 | Tồn tại | Nền tảng | ありました | Có ở đây rồi (khi tìm thấy đồ vật đang tìm) | ひきだしの なかに ありました！ |
 | Cuối câu | Nền tảng | 〜よ / 〜ね | Nhấn mạnh thông tin mới (よ) / Xác nhận, chia sẻ (ね) | いるよ / いませんね |
 | Phát âm | Nền tảng | Trường âm & Âm ngắt (っ/ッ) | Kéo dài 5 nguyên âm; gấp đôi phụ âm trước hàng か, さ, た, ぱ | とけい, ひこうき, きっぷ (kippu), あさって (asatte) |
+| Thời gian & Thói quen | Nền tảng | [Thời gian] に Vます | Làm hành động V vào lúc [thời gian cụ thể] | まいあさ 6じに おきます (毎朝 6時に 起きます) |
+| Thời gian & Thói quen | Nền tảng | [Thời gian] ごろ Vます | Làm hành động V vào khoảng [thời gian] | だいたい 11じごろ ねます (だいたい 11時ごろ 寝ます) |
+| Thời gian & Thói quen | Nền tảng | [Thời gian] から [Thời gian] まで | Từ [thời gian bắt đầu] đến [thời gian kết thúc] | 7じから 8じまで ジョギングを します (7時から 8時まで ジョギングを します) |
+| Kế hoạch & Rủ rê | Nền tảng | [Ngày / giờ] が いいです | Chọn / đề xuất [ngày / giờ] là phù hợp (tốt) | どようびが いいです / 3じが いいです (土曜日が いいです / 3時が いいです) |
