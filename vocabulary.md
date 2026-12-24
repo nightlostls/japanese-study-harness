@@ -13,7 +13,6 @@
 | Thông tin cá nhân | みなさん | minasan | mọi người |
 | Thông tin cá nhân | ともだち | tomodachi | bạn bè |
 | Thông tin cá nhân | おなじ | onaji | giống nhau |
-| Thông tin cá nhân | かいしゃ | kaisha | công ty |
 | Thông tin cá nhân | えーと | eeto | ờ... |
 | Thông tin cá nhân | そうですか | sou desu ka | vậy à |
 | Thông tin cá nhân | こくせき | kokuseki | quốc tịch |
@@ -63,42 +62,24 @@
 | Số đếm & Quán ăn | うーん | uun | ừm (đang suy nghĩ) |
 | Số đếm & Quán ăn | すみません | sumimasen | xin lỗi (gọi nhân viên / bắt chuyện) |
 | Số đếm & Quán ăn | ある / あります | aru / arimasu | có |
-| Công sở & Hành động | 更衣室 (こういしつ) | kooishitsu | phòng thay đồ |
-| Công sở & Hành động | 食堂 (しょくどう) | shokudoo | nhà ăn |
-| Công sở & Hành động | 給湯室 (きゅうとうしつ) | kyuutooshitsu | phòng pha trà / cà phê |
-| Công sở & Hành động | 会議室 (かいぎしつ) | kaigishitsu | phòng họp |
-| Công sở & Hành động | 喫煙所 (きつえんじょ) | kitsuenjo | khu vực hút thuốc |
-| Công sở & Hành động | 倉庫 (そうこ) | sooko | nhà kho |
-| Công sở & Hành động | 応接室 (おうせつしつ) | oosetsushitsu | phòng tiếp khách |
-| Công sở & Hành động | 事務室 (じむしつ) | jimushitsu | văn phòng |
-| Công sở & Hành động | 着替える / 着替えます | kigaeru / kigaemasu | thay quần áo |
-| Công sở & Hành động | ご飯を食べる / 食べます | gohan o taberu / tabemasu | ăn cơm |
-| Công sở & Hành động | お茶をいれる / いれます | ocha o ireru / iremasu | pha trà |
-| Công sở & Hành động | 打ち合わせをする / します | uchiawase o suru / shimasu | họp / trao đổi |
-| Công sở & Hành động | ほんをよみます | hon o yomimasu | đọc sách |
-| Công sở & Hành động | 男性 (だんせい) | dansee | nam giới |
-| Công sở & Hành động | いる / います | iru / imasu | có / ở (người) |
-| Công sở & Hành động | たぶん | tabun | có lẽ |
-| Công sở & Hành động | 探してみます (さがしてみます) | sagashite mimasu | tôi sẽ thử tìm |
-| Vị trí & Đồ dùng | 上 (うえ) / 下 (した) | ue / shita | trên / dưới |
+| Địa điểm & Hành động | 更衣室 (こういしつ) | kooishitsu | phòng thay đồ |
+| Địa điểm & Hành động | 食堂 (しょくどう) | shokudoo | nhà ăn |
+| Địa điểm & Hành động | ご飯を食べる / 食べます | gohan o taberu / tabemasu | ăn cơm |
+| Địa điểm & Hành động | いる / います | iru / imasu | có / ở (người) |
+| Địa điểm & Hành động | たぶん | tabun | có lẽ |
+| Địa điểm & Hành động | 探してみます (さがしてみます) | sagashite mimasu | tôi sẽ thử tìm |
 | Vị trí & Đồ dùng | 中 (なか) / 横 (よこ) | naka / yoko | trong / bên cạnh |
 | Vị trí & Đồ dùng | ここ / そこ / あそこ | koko / soko / asoko | đằng này / đằng đó / đằng kia |
 | Vị trí & Đồ dùng | 箱 (はこ) | hako | cái hộp |
-| Vị trí & Đồ dùng | FAX (ファックス) | fakkusu | máy fax |
-| Vị trí & Đồ dùng | コピー機 (コピーき) | kopiiki | máy photocopy |
 | Vị trí & Đồ dùng | はさみ | hasami | cái kéo |
 | Vị trí & Đồ dùng | 机 (つくえ) | tsukue | bàn |
 | Vị trí & Đồ dùng | ごみ箱 (ごみばこ) | gomibako | thùng rác |
-| Vị trí & Đồ dùng | のり | nori | hồ dán |
 | Vị trí & Đồ dùng | 引き出し (ひきだし) | hikidashi | ngăn kéo |
 | Vị trí & Đồ dùng | ガムテープ | gamu-teepu | băng dính |
 | Vị trí & Đồ dùng | ありました | arimashita | có ở đây (khi tìm thấy) |
-| Phát âm bổ sung | おばあさん / おじいさん | obaasan / ojiisan | bà / ông |
-| Phát âm bổ sung | すうじ / とけい | suuji / tokei | chữ số / đồng hồ |
 | Phát âm bổ sung | おねえさん / ひこうき | oneesan / hikouki | chị gái / máy bay |
 | Phát âm bổ sung | こおり / きっぷ / あさって | koori / kippu / asatte | đá / vé / ngày kia |
 | Kanji trọng tâm | 魚 | さかな (Hán Việt: NGƯ) | cá |
-| Kanji trọng tâm | 上 | うえ (Hán Việt: THƯỢNG) | trên (thượng) |
 | Kanji trọng tâm | 下 | した (Hán Việt: HẠ) | dưới (hạ) |
 | Kanji trọng tâm | 中 | なか (Hán Việt: TRUNG) | trong (trung) |
 | Thời gian (Giờ & Buổi) | 今 (いま) | ima | bây giờ |
@@ -157,3 +138,49 @@
 | Kanji trọng tâm | 土 | ど / つち (Hán Việt: THỔ) | đất / thứ Bảy |
 | Kanji trọng tâm | 日 | にち / ひ (Hán Việt: NHẬT) | mặt trời, ngày / Chủ nhật |
 | Kanji trọng tâm | 曜 | よう (Hán Việt: DIỆU) | thứ trong tuần (〜曜日) |
+| Thời gian & Lượng từ | 日時 (にちじ) / 時 (とき) | nichiji / toki | ngày giờ / khi, lúc |
+| Thời gian & Lượng từ | 〜枚 (まい) | 〜mai | 〜 tờ / tấm / miếng (vật mỏng phẳng) |
+| Thời gian & Lượng từ | 13時 〜 0時 | じゅうさんじ (13h), じゅうよじ (14h), じゅうごじ (15h), じゅうろくじ (16h), じゅうしちじ (17h), じゅうはちじ (18h), じゅうくじ (19h), にじゅうじ (20h), にじゅういちじ (21h), にじゅうにじ (22h), にじゅうさんじ (23h), れいじ (0h) | giờ hệ 24 tiếng (1h chiều đến 12h đêm) |
+| Thời gian & Lượng từ | 〜までに | 〜made ni | cho đến trước 〜 (hạn chót) |
+| Thời gian & Lượng từ | あとで | ato de | sau đó / lát nữa |
+| Thời gian & Lượng từ | すぐに | suguni | ngay lập tức |
+| Nhờ vả & Giao tiếp | 置いて (ください) | oite (kudasai) | (hãy) đặt / để |
+| Nhờ vả & Giao tiếp | 取って (ください) | totte (kudasai) | (hãy) lấy |
+| Nhờ vả & Giao tiếp | 並べて (ください) | narabete (kudasai) | (hãy) sắp xếp |
+| Nhờ vả & Giao tiếp | 片付けて (ください) | katazukete (kudasai) | (hãy) dọn dẹp |
+| Nhờ vả & Giao tiếp | 捨てて (ください) | sutete (kudasai) | (hãy) vứt |
+| Nhờ vả & Giao tiếp | 持って来て (ください) | motte-kite (kudasai) | (hãy) mang đến đây |
+| Nhờ vả & Giao tiếp | 持って行って (ください) | motte-itte (kudasai) | (hãy) mang đến đó |
+| Nhờ vả & Giao tiếp | 閉めて (ください) | shimete (kudasai) | (hãy) đóng |
+| Nhờ vả & Giao tiếp | 手伝って (ください) | tetsudatte (kudasai) | (hãy) giúp |
+| Nhờ vả & Giao tiếp | 来てください | kite kudasai | hãy đến |
+| Nhờ vả & Giao tiếp | もしもし | moshi moshi | alo (khi nghe/gọi điện thoại) |
+| Nhờ vả & Giao tiếp | 電話する / 電話します | denwa-suru / denwa-shimasu | gọi điện thoại |
+| Nhờ vả & Giao tiếp | 電話してください | denwa-shite kudasai | hãy gọi điện thoại |
+| Nhờ vả & Giao tiếp | 貸す / 貸します | kasu / kashimasu | cho mượn |
+| Nhờ vả & Giao tiếp | 借りる / 借ります | kariru / karimasu | mượn |
+| Nhờ vả & Giao tiếp | いいよ | ii yo | được chứ! (cách nói thân mật của いいですよ) |
+| Nhờ vả & Giao tiếp | ありますよ / あるよ | arimasu yo / aru yo | tôi có đấy / có đấy |
+| Khách sạn & Du lịch | ごみ | gomi | rác |
+| Khách sạn & Du lịch | 窓 (まど) | mado | cửa sổ |
+| Khách sạn & Du lịch | リモコン | rimokon | điều khiển từ xa |
+| Khách sạn & Du lịch | コピー | kopii | photocopy / bản sao |
+| Khách sạn & Du lịch | 隣 (となり) | tonari | bên cạnh |
+| Khách sạn & Du lịch | ペン | pen | cái bút |
+| Khách sạn & Du lịch | 充電器 (じゅうでんき) | juudenki | bộ sạc pin |
+| Khách sạn & Du lịch | 石けん | sekken | xà phòng |
+| Khách sạn & Du lịch | シャンプー | shanpuu | dầu gội đầu |
+| Khách sạn & Du lịch | コンディショナー | kondishonaa | dầu xả |
+| Khách sạn & Du lịch | 歯ブラシ (はブラシ) | haburashi | bàn chải đánh răng |
+| Khách sạn & Du lịch | かみそり | kamisori | dao cạo râu |
+| Khách sạn & Du lịch | タオル | taoru | khăn mặt |
+| Khách sạn & Du lịch | バスタオル | basu-taoru | khăn tắm |
+| Khách sạn & Du lịch | トイレットペーパー | toiretto-peepaa | giấy vệ sinh |
+| Nhà hàng & Bàn ăn | フォーク | fooku | dĩa |
+| Nhà hàng & Bàn ăn | ナイフ | naifu | dao (ăn) |
+| Nhà hàng & Bàn ăn | スプーン | supuun | thìa |
+| Nhà hàng & Bàn ăn | はし | hashi | đũa |
+| Nhà hàng & Bàn ăn | 塩 (しお) | shio | muối |
+| Nhà hàng & Bàn ăn | こしょう | koshoo | hạt tiêu |
+| Nhà hàng & Bàn ăn | 砂糖 (さとう) | satoo | đường |
+| Nhà hàng & Bàn ăn | ミルク | miruku | sữa |
