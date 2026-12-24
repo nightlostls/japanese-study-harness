@@ -8,7 +8,7 @@
 | Hình thức làm bài | Làm trực tiếp trên khung chat (gõ đáp án kèm lý do nếu phân vân) |
 | Lịch học - 06:00 sáng | Từ mới & Kanji (5–6 câu ngắn): Kiểm tra cách đọc, nghĩa và nhận diện mặt chữ từ mới cùng Kanji trọng tâm (魚, 上, 下, 中). |
 | Lịch học - 11:00 trưa | Phản xạ ngữ pháp ngắn (5–6 câu ngắn): Đưa từ mới buổi sáng vào khung ngữ pháp ngắn (điền trợ từ に, を, の, が; chia phủ định じゃないです / ません; わかります). |
-| Lịch học - 20:00 tối | Tổng hợp chuyên sâu (8–10 câu dài): Xâu chuỗi thành câu dài, dịch câu, tình huống thực tế (quán ăn, công sở, giới thiệu) và vá toàn bộ lỗi sai trong ngày. |
+| Lịch học - 20:00 tối | Tổng hợp chuyên sâu (8–10 câu dài): Xâu chuỗi thành câu dài, dịch câu, tình huống thực tế (quán ăn, du lịch, khách sạn, trò chuyện hằng ngày, giới thiệu) và vá toàn bộ lỗi sai trong ngày. |
 | Lệnh: Kiểm tra | Tạo ngay bộ 6-8 câu mới không trùng lặp |
 | Lệnh: Thêm: [...] | Bổ sung ngữ pháp hoặc từ mới vào kho dữ liệu |
 | Lệnh: Bỏ: [...] | Loại bỏ ngữ pháp khỏi danh sách kiểm tra |
