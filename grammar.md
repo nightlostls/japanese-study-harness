@@ -28,3 +28,6 @@
 | Thời gian & Thói quen | Nền tảng | [Thời gian] ごろ Vます | Làm hành động V vào khoảng [thời gian] | だいたい 11じごろ ねます (だいたい 11時ごろ 寝ます) |
 | Thời gian & Thói quen | Nền tảng | [Thời gian] から [Thời gian] まで | Từ [thời gian bắt đầu] đến [thời gian kết thúc] | 7じから 8じまで ジョギングを します (7時から 8時まで ジョギングを します) |
 | Kế hoạch & Rủ rê | Nền tảng | [Ngày / giờ] が いいです | Chọn / đề xuất [ngày / giờ] là phù hợp (tốt) | どようびが いいです / 3じが いいです (土曜日が いいです / 3時が いいです) |
+| Nhờ vả & Yêu cầu | Nền tảng | V-てください | Làm ơn làm giúp tôi V (nhờ vả lịch sự) | ちょっと てつだって ください (Hãy giúp tôi một chút) |
+| Nhờ vả & Yêu cầu | Nền tảng | V-て / V-てくれる？ | Làm giúp tôi V được chứ? (nhờ vả thân mật, thường ngày) | ペンを かしてくれる？ (Cho tôi mượn cái bút được chứ?) |
+| Nhờ vả & Yêu cầu | Nền tảng | N（を）かしてください | Làm ơn cho tôi mượn N | じゅうでんきを かしてください (Làm ơn cho tôi mượn bộ sạc pin) |
