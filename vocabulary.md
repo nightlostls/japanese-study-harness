@@ -184,3 +184,17 @@
 | Nhà hàng & Bàn ăn | こしょう | koshoo | hạt tiêu |
 | Nhà hàng & Bàn ăn | 砂糖 (さとう) | satoo | đường |
 | Nhà hàng & Bàn ăn | ミルク | miruku | sữa |
+| Kanji trọng tâm | 時 | じ / とき (Hán Việt: THỜI) | giờ / khi, lúc |
+| Kanji trọng tâm | 分 | ふん / ぷん (Hán Việt: PHÂN) | phút |
+| Kanji trọng tâm | 半 | はん (Hán Việt: BÁN) | rưỡi / một nửa |
+| Kanji trọng tâm | 枚 | まい (Hán Việt: MAI) | tờ / tấm / miếng |
+| Kanji trọng tâm | 窓 | まど (Hán Việt: SONG) | cửa sổ |
+| Kanji trọng tâm | 隣 | となり (Hán Việt: LÂN) | bên cạnh |
+| Kanji trọng tâm | 塩 | しお (Hán Việt: DIÊM) | muối |
+| Kanji trọng tâm | 砂糖 | さとう (Hán Việt: SA ĐƯỜNG) | đường |
+| Kanji trọng tâm | 歯 | は (Hán Việt: XỈ) | răng (trong 歯ブラシ) |
+| Kanji trọng tâm | 貸 | かす / かします (Hán Việt: THẢI) | cho mượn |
+| Kanji trọng tâm | 借 | かりる / かります (Hán Việt: TÁ) | mượn |
+| Kanji trọng tâm | 電話 | でんわ (Hán Việt: ĐIỆN THOẠI) | điện thoại |
+| Kanji trọng tâm | 充電 | じゅうでん (Hán Việt: SUNG ĐIỆN) | sạc pin (trong 充電器) |
+| Nhờ vả & Giao tiếp | すみません、これ、50枚コピーをおねがいします。 | sumimasen, kore, gojuumai kopii o onegaishimasu (50枚 = ごじゅうまい) | Xin lỗi, làm ơn photo giúp tôi cái này 50 tờ ạ. |
