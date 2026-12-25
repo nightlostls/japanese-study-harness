@@ -31,3 +31,4 @@
 | Nhờ vả & Yêu cầu | Nền tảng | V-てください | Làm ơn làm giúp tôi V (nhờ vả lịch sự) | ちょっと てつだって ください (Hãy giúp tôi một chút) |
 | Nhờ vả & Yêu cầu | Nền tảng | V-て / V-てくれる？ | Làm giúp tôi V được chứ? (nhờ vả thân mật, thường ngày) | ペンを かしてくれる？ (Cho tôi mượn cái bút được chứ?) |
 | Nhờ vả & Yêu cầu | Nền tảng | N（を）かしてください | Làm ơn cho tôi mượn N | じゅうでんきを かしてください (Làm ơn cho tôi mượn bộ sạc pin) |
+| Nhờ vả & Yêu cầu | Nền tảng | N をおねがいします | Làm ơn giúp tôi N (yêu cầu dịch vụ lịch sự) | すみません、これ、50枚コピーをおねがいします。 (Xin lỗi, làm ơn photo giúp tôi cái này 50 tờ ạ.) |
