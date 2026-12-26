@@ -198,3 +198,51 @@
 | Kanji trọng tâm | 電話 | でんわ (Hán Việt: ĐIỆN THOẠI) | điện thoại |
 | Kanji trọng tâm | 充電 | じゅうでん (Hán Việt: SUNG ĐIỆN) | sạc pin (trong 充電器) |
 | Nhờ vả & Giao tiếp | すみません、これ、50枚コピーをおねがいします。 | sumimasen, kore, gojuumai kopii o onegaishimasu (50枚 = ごじゅうまい) | Xin lỗi, làm ơn photo giúp tôi cái này 50 tờ ạ. |
+| Sở thích & Giải trí | 趣味 (しゅみ) | shumi | sở thích |
+| Sở thích & Giải trí | スポーツ | supootsu | thể thao |
+| Sở thích & Giải trí | 音楽 (おんがく) | ongaku | âm nhạc |
+| Sở thích & Giải trí | 読書 (どくしょ) | dokusho | đọc sách |
+| Sở thích & Giải trí | 買い物 (かいもの) | kaimono | mua sắm |
+| Sở thích & Giải trí | 料理 (りょうり) | ryoori | nấu ăn |
+| Sở thích & Giải trí | マンガ | manga | manga (truyện tranh) |
+| Sở thích & Giải trí | アニメ | anime | anime (phim hoạt hình) |
+| Sở thích & Giải trí | どんな | donna | loại nào |
+| Sở thích & Giải trí | バスケットボール | basuketto-booru | bóng rổ |
+| Sở thích & Giải trí | 水泳 (すいえい) | suiee | bơi lội |
+| Sở thích & Giải trí | 大好き（な） (だいすき（な）) | daisuki na | rất thích |
+| Sở thích & Giải trí | そうですねえ | soo desu nee | Để tôi xem nào (dùng khi suy nghĩ) |
+| Sở thích & Giải trí | テニス | tenisu | tennis |
+| Sở thích & Giải trí | パチンコ | pachinko | pachinko |
+| Hoạt động hằng ngày & Ngày nghỉ | 聞く / 聞きます (きく / ききます) | kiku / kikimasu | nghe |
+| Hoạt động hằng ngày & Ngày nghỉ | 本 (ほん) | hon | quyển sách |
+| Hoạt động hằng ngày & Ngày nghỉ | 読む / 読みます (よむ / よみます) | yomu / yomimasu | đọc |
+| Hoạt động hằng ngày & Ngày nghỉ | テレビ | terebi | tivi |
+| Hoạt động hằng ngày & Ngày nghỉ | 見る / 見ます (みる / みます) | miru / mimasu | xem |
+| Hoạt động hằng ngày & Ngày nghỉ | 掃除 (そうじ) | sooji | dọn dẹp / quét dọn |
+| Hoạt động hằng ngày & Ngày nghỉ | 洗濯 (せんたく) | sentaku | giặt giũ |
+| Hoạt động hằng ngày & Ngày nghỉ | 散歩 (さんぽ) | sanpo | đi bộ |
+| Hoạt động hằng ngày & Ngày nghỉ | 勉強する / 勉強します (べんきょうする / べんきょうします) | benkyoo-suru / benkyoo-shimasu | học |
+| Hoạt động hằng ngày & Ngày nghỉ | ゆっくりする / ゆっくりします | yukkuri-suru / yukkuri-shimasu | thong thả, nghỉ ngơi |
+| Hoạt động hằng ngày & Ngày nghỉ | 休みの日 (やすみのひ) | yasumi no hi | ngày nghỉ |
+| Hoạt động hằng ngày & Ngày nghỉ | 外 (そと) | soto | bên ngoài |
+| Hoạt động hằng ngày & Ngày nghỉ | 1人で (ひとりで) | hitori de | một mình |
+| Hoạt động hằng ngày & Ngày nghỉ | ごろごろ（する / します） | gorogoro suru / shimasu | không làm gì, nằm ườn nghỉ ngơi |
+| Hoạt động hằng ngày & Ngày nghỉ | 〜かなあ | ~kanaa | đây nhỉ, có ~ không nhỉ (vừa nói vừa suy nghĩ) |
+| Hoạt động hằng ngày & Ngày nghỉ | えらいですね | erai desu ne | Giỏi thế! |
+| Trạng từ tần suất | いつも | itsumo | luôn luôn |
+| Trạng từ tần suất | たいてい | taitee | thường, hầu hết, đa số |
+| Trạng từ tần suất | よく | yoku | thường, hay |
+| Trạng từ tần suất | ときどき | tokidoki | thỉnh thoảng |
+| Trạng từ tần suất | あまり | amari | không ~ lắm (đi với phủ định) |
+| Trạng từ tần suất | ぜんぜん | zenzen | hoàn toàn không (đi với phủ định) |
+| SNS & Đời sống | ショッピング | shoppingu | mua sắm |
+| SNS & Đời sống | ファッション | fasshon | thời trang |
+| SNS & Đời sống | 投稿 (とうこう) | tookoo | bài viết (đăng bài) |
+| SNS & Đời sống | フォロワー | forowaa | người theo dõi |
+| SNS & Đời sống | フォロー中 (フォローちゅう) | foroochuu | đang theo dõi |
+| SNS & Đời sống | 募集中 (ぼしゅうちゅう) | boshuuchuu | đang tuyển |
+| Kanji trọng tâm | 読 | よむ (Hán Việt: ĐỘC) | đọc |
+| Kanji trọng tâm | 聞 | きく (Hán Việt: VĂN) | nghe |
+| Kanji trọng tâm | 見 | みる (Hán Việt: KIẾN) | xem, nhìn |
+| Kanji trọng tâm | 友 | とも (Hán Việt: HỮU) | bạn bè |
+| Kanji trọng tâm | 何 | なに (Hán Việt: HÀ) | cái gì |
